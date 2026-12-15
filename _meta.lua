@@ -1,6 +1,6 @@
 local _ = require("gettext")
 return {
-    version     = "1.1.2",
+    version     = "1.1.3",
     fullname    = _("Awalé"),
     description = _("Awalé (Oware) — sow and capture seeds, against the AI or a friend."),
 }
